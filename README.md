@@ -73,7 +73,7 @@
 
 《A 股国外经典策略研究报告（2026）》第一版，PDF，22 种方法逐一成页、适配指数全部原始分：
 
-**[点此领取报告 PDF](https://wx.mykernel.cn/share/d51c658f3977b963/r-e5b5830263b743c6/get.html?from=gh)**
+**[点此领取报告 PDF](https://wx.mykernel.cn/share/d51c658f3977b963/r-e5b5830263b743c6/report-classic-2026-v1.pdf?from=gh)**
 
 ## 继续使用
 
